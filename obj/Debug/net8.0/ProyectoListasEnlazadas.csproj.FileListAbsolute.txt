@@ -1,0 +1,14 @@
+c:\Users\USUARIO\ProyectoListasEnlazadas\bin\Debug\net8.0\ProyectoListasEnlazadas.exe
+C:\Users\USUARIO\ProyectoListasEnlazadas\bin\Debug\net8.0\ProyectoListasEnlazadas.deps.json
+C:\Users\USUARIO\ProyectoListasEnlazadas\bin\Debug\net8.0\ProyectoListasEnlazadas.runtimeconfig.json
+c:\Users\USUARIO\ProyectoListasEnlazadas\bin\Debug\net8.0\ProyectoListasEnlazadas.dll
+c:\Users\USUARIO\ProyectoListasEnlazadas\bin\Debug\net8.0\ProyectoListasEnlazadas.pdb
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.AssemblyInfoInputs.cache
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.AssemblyInfo.cs
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.csproj.CoreCompileInputs.cache
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.dll
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\refint\ProyectoListasEnlazadas.dll
+c:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.pdb
+C:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ProyectoListasEnlazadas.genruntimeconfig.cache
+C:\Users\USUARIO\ProyectoListasEnlazadas\obj\Debug\net8.0\ref\ProyectoListasEnlazadas.dll
